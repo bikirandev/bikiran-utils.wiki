@@ -118,7 +118,7 @@ To override styles:
 For complete documentation and usage examples, please see:
 [Components Documentation](https://github.com/bikirandev/7502NPM-Bikiran-Utils/tree/main/documents)
 
-Sure! Here's just the **"How to Contribute"** section in Markdown:
+Here's just the **"How to Contribute"** section in Markdown:
 
 ## 🤝 How to Contribute
 
