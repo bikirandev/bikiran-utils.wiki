@@ -20,8 +20,8 @@ Perfect! Here's how you can update the **"Available Components"** section so tha
 
 Each component below links to its own documentation page for detailed usage:
 
-1. [Pagination]()
-2. [FilterBarWrapper]()
+1. [Pagination](https://github.com/bikirandev/bikiran-utils/wiki/2.-Pagination)
+2. [FilterBarWrapper](https://github.com/bikirandev/bikiran-utils/wiki/3.-FilterBarWrapper)
 3. [ServicesPopup]()
 4. [ButtonWrapper](https://github.com/bikirandev/bikiran-utils/wiki/4.-ButtonWrapper)
 5. [CurrencySelector]()
