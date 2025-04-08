@@ -29,9 +29,9 @@ Each component below links to its own documentation page for detailed usage:
 7. [PageLoading](https://github.com/bikirandev/bikiran-utils/wiki/8.-PageLoading)
 8. [LoadingComp](https://github.com/bikirandev/bikiran-utils/wiki/9.-LoadingComp)
 9. [CookiesAcceptPopup](https://github.com/bikirandev/bikiran-utils/wiki/10.-CookiesAcceptPopup)
-10. [ProfileManage]()
-11. [TooltipUserInfo]()
-12. [UserInfoComp]()
+10. [ProfileManage](https://github.com/bikirandev/bikiran-utils/wiki/11.-ProfileManage)
+11. [TooltipUserInfo](https://github.com/bikirandev/bikiran-utils/wiki/12.-TooltipUserInfo)
+12. [UserInfoComp](https://github.com/bikirandev/bikiran-utils/wiki/13.-UserInfoComp)
 
 ## Getting Started  
 
