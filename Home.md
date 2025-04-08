@@ -117,9 +117,7 @@ To override styles:
 ### Requirements  
 - Next.js 14+  
 - Tailwind CSS v3+ (**must** have `primary`/`secondary` colors defined)  
-
-For advanced theming, see the [documentation](https://github.com/bikirandev/7502NPM-Bikiran-Utils/tree/main/documents).  
-
+ 
 ## Documentation
 
 For complete documentation and usage examples, please see:
