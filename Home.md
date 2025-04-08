@@ -40,13 +40,13 @@ Each component below links to its own documentation page for detailed usage:
 Install the package via **npm**:  
 
 ```bash
-npm install 7502NPM-Bikiran-Utils
+npm install @bikiran/utils
 ```  
 
 Or via **yarn**:  
 
 ```bash
-yarn add 7502NPM-Bikiran-Utils
+yarn add @bikiran/utils
 ```  
 
 Got it! Here's the updated **"Getting Started"** section that includes a **realistic example Tailwind config** showing how users can define `primary` and `secondary` with extended color scales using CSS variables—just like your package expects.
