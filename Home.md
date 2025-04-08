@@ -1,4 +1,4 @@
-# 7502NPM-Bikiran-Utils
+# NPM-Bikiran-Utils
 
 ## Overview
 
@@ -22,13 +22,13 @@ Each component below links to its own documentation page for detailed usage:
 
 1. [Pagination](https://github.com/bikirandev/bikiran-utils/wiki/2.-Pagination)
 2. [FilterBarWrapper](https://github.com/bikirandev/bikiran-utils/wiki/3.-FilterBarWrapper)
-3. [ServicesPopup]()
+3. [ServicesPopup](https://github.com/bikirandev/bikiran-utils/wiki/5.-ServicePopup)
 4. [ButtonWrapper](https://github.com/bikirandev/bikiran-utils/wiki/4.-ButtonWrapper)
-5. [CurrencySelector]()
-6. [CustomSidebar]()
-7. [PageLoading]()
-8. [LoadingComp]()
-9. [CookiesAcceptPopup]()
+5. [CurrencySelector](https://github.com/bikirandev/bikiran-utils/wiki/6.-CurrencySelector)
+6. [CustomSidebar](https://github.com/bikirandev/bikiran-utils/wiki/7.-CustomSidebar)
+7. [PageLoading](https://github.com/bikirandev/bikiran-utils/wiki/8.-PageLoading)
+8. [LoadingComp](https://github.com/bikirandev/bikiran-utils/wiki/9.-LoadingComp)
+9. [CookiesAcceptPopup](https://github.com/bikirandev/bikiran-utils/wiki/10.-CookiesAcceptPopup)
 10. [ProfileManage]()
 11. [TooltipUserInfo]()
 12. [UserInfoComp]()
@@ -152,7 +152,6 @@ We welcome contributions! To contribute to the package :
 - Use consistent naming and follow the existing code style.
 
 Thanks for your contribution! ❤️
-```
 
 ## License
 
