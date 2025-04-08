@@ -48,11 +48,6 @@ Or via **yarn**:
 ```bash
 yarn add @bikiran/utils
 ```  
-
-Got it! Here's the updated **"Getting Started"** section that includes a **realistic example Tailwind config** showing how users can define `primary` and `secondary` with extended color scales using CSS variables—just like your package expects.
-
----
-
 ### How It Works  
 
 This package is designed to **seamlessly inherit your project’s Tailwind CSS theme**. It automatically uses your existing:  
