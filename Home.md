@@ -1,0 +1,134 @@
+# 7502NPM-Bikiran-Utils
+
+## Overview
+
+A collection of utility components specifically developed for our organization's internal projects. While primarily tailored to our needs, others may find some components useful.
+
+⚠️ **Important Note**: This package was optimized for our specific use cases and may not work as expected in all projects. Use with caution.
+
+## Dependencies
+
+- `clsx`
+- `tailwind-merge`
+- `Next.js`
+
+Perfect! Here's how you can update the **"Available Components"** section so that each component is a clickable item linking to its dedicated documentation page in your GitHub wiki:
+
+---
+
+## Available Components
+
+Each component below links to its own documentation page for detailed usage:
+
+1. [Pagination]()
+2. [FilterBarWrapper]()
+3. [ServicesPopup]()
+4. [ButtonWrapper]()
+5. [CurrencySelector]()
+6. [CustomSidebar]()
+7. [PageLoading]()
+8. [LoadingComp]()
+9. [CookiesAcceptPopup]()
+10. [ProfileManage]()
+11. [TooltipUserInfo]()
+12. [UserInfoComp]()
+
+## Getting Started  
+
+### Installation  
+
+Install the package via **npm**:  
+
+```bash
+npm install 7502NPM-Bikiran-Utils
+```  
+
+Or via **yarn**:  
+
+```bash
+yarn add 7502NPM-Bikiran-Utils
+```  
+
+Got it! Here's the updated **"Getting Started"** section that includes a **realistic example Tailwind config** showing how users can define `primary` and `secondary` with extended color scales using CSS variables—just like your package expects.
+
+---
+
+### How It Works  
+
+This package is designed to **seamlessly inherit your project’s Tailwind CSS theme**. It automatically uses your existing:  
+- **Primary/secondary colors**  
+- **Font families**  
+- **Spacing scale**  
+- **Other design tokens**  
+
+No extra configuration is needed—just ensure your `tailwind.config.js` is properly set up.
+
+#### Example:  
+Your `tailwind.config.js` should define colors using CSS variables like this:  
+
+```js
+theme: {
+  extend: {
+    colors: {
+      primary: {
+        DEFAULT: "var(--primary)",
+        50: "var(--primary-50)",
+        100: "var(--primary-100)",
+        200: "var(--primary-200)",
+        300: "var(--primary-300)",
+        500: "var(--primary-500)",
+        700: "var(--primary-700)",
+        900: "var(--primary-900)",
+      },
+      secondary: {
+        DEFAULT: "var(--secondary)",
+        50: "var(--secondary-50)",
+        100: "var(--secondary-100)",
+        300: "var(--secondary-300)",
+        500: "var(--secondary-500)",
+        700: "var(--secondary-700)",
+        900: "var(--secondary-900)",
+      },
+    },
+  },
+}
+```  
+
+This setup allows all components—like `<ButtonWrapper>` and `<CurrencySelector>`—to **automatically inherit your color scheme** across different shades.
+
+### Basic Usage  
+
+1. **Import Components**  
+   ```tsx
+   import { ButtonWrapper, PageLoading } from "7502NPM-Bikiran-Utils";
+   ```  
+
+2. **Use with Your Theme**  
+   ```tsx
+   // Buttons will adopt your project's `primary`/`secondary` colors
+   <ButtonWrapper variant="primary">Click Me</ButtonWrapper>
+   ```  
+
+### Customization (Optional)  
+To override styles:  
+- Use `className` props (e.g., `<ButtonWrapper className="bg-red-500">`)  
+- Extend your Tailwind config (recommended for consistency)  
+
+### Requirements  
+- Next.js 14+  
+- Tailwind CSS v3+ (**must** have `primary`/`secondary` colors defined)  
+
+For advanced theming, see the [documentation](https://github.com/bikirandev/7502NPM-Bikiran-Utils/tree/main/documents).  
+
+## Documentation
+
+For complete documentation and usage examples, please see:
+[Components Documentation](https://github.com/bikirandev/7502NPM-Bikiran-Utils/tree/main/documents)
+
+## License
+
+MIT License
+
+## Author
+
+Developed by [Bikiran](https://bikiran.com/)
