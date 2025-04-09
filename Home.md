@@ -12,8 +12,6 @@ A collection of utility components specifically developed for our organization's
 - `tailwind-merge`
 - `Next.js`
 
-Perfect! Here's how you can update the **"Available Components"** section so that each component is a clickable item linking to its dedicated documentation page in your GitHub wiki:
-
 ---
 
 ## Available Components
